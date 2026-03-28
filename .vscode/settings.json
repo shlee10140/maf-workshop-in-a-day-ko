@@ -1,0 +1,10 @@
+{
+    "chat.mcp.serverSampling": {
+        "maf-workshop-in-a-day-ko/.vscode/mcp.json: todo-list": {
+            "allowedModels": [
+                "copilot/auto",
+                "copilot/gpt-5-mini"
+            ]
+        }
+    }
+}
