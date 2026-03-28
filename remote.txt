@@ -1,2 +1,4 @@
-origin	https://github.com/Azure-Samples/maf-workshop-in-a-day-ko (fetch)
-origin	https://github.com/Azure-Samples/maf-workshop-in-a-day-ko (push)
+origin	https://github.com/shlee10140/maf-workshop-in-a-day-ko.git (fetch)
+origin	https://github.com/shlee10140/maf-workshop-in-a-day-ko.git (push)
+upstream	https://github.com/Azure-Samples/maf-workshop-in-a-day-ko (fetch)
+upstream	https://github.com/Azure-Samples/maf-workshop-in-a-day-ko (push)
